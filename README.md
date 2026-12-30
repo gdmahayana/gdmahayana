@@ -16,7 +16,7 @@ Kode aplikasi di akun ini saya buat dengan bantuan AI (*vibe coding*).
 
 ### Proyek
 
-- **[Aerarium](https://github.com/gdmahayana/aerarium):** aplikasi desktop untuk menyusun dan mengelola anggaran OPD, dengan cara kerja yang meniru Git. Dibuat dengan Rust, Svelte, dan TypeScript.
+- <img src="https://raw.githubusercontent.com/gdmahayana/aerarium/dev/docs/logo/ikon-kecil.svg" alt="" width="20" height="20" align="center"> **[Aerarium](https://github.com/gdmahayana/aerarium):** aplikasi desktop untuk menyusun dan mengelola anggaran OPD, dengan cara kerja yang meniru Git. Dibuat dengan Rust, Svelte, dan TypeScript.
 - **[Tabularium](https://github.com/gdmahayana/tabularium):** aplikasi desktop untuk mengelola data statistik sektoral, dari pengumpulan sampai siap diserahkan. Dibuat dengan Rust, Svelte, TypeScript, dan Python.
 
 ### Tech Stack
