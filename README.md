@@ -8,7 +8,7 @@
 
 Saya perencana di Dinas Pemberdayaan Masyarakat dan Desa Kabupaten Karangasem, Bali. Latar belakang saya Ekonomi Pembangunan, dan pekerjaan saya sehari-hari meliputi Renstra, Renja, RKA, DPA, dan data SIPD.
 
-Di luar jam kantor saya membuat aplikasi dan merawat server kecil di rumah.
+Di luar jam kantor saya membuat aplikasi.
 
 ### Dikembangkan dengan AI
 
